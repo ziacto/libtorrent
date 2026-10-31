@@ -37,6 +37,9 @@ resolution pass that survives path_sanitize_flags::default_flags
 moving on to a newer ruleset.
 """
 
+import utils.http_session
+import utils.transport
+import utils.session
 from argparse import ArgumentParser
 from dataclasses import dataclass
 from pathlib import Path
